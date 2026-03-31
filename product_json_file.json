@@ -1,0 +1,345 @@
+[{
+  "_id": {
+    "$oid": "692b179ae5e8a9beebc75a20"
+  },
+  "name": "banana",
+  "description": [
+    "fresh"
+  ],
+  "price": 50,
+  "offerPrice": 43,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764431770/vy0wotltt0pmsh3ljdch.png"
+  ],
+  "category": "Fruits",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T15:56:10.766Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T15:56:10.766Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b17c3e5e8a9beebc75a22"
+  },
+  "name": "Bred",
+  "description": [
+    "good"
+  ],
+  "price": 40,
+  "offerPrice": 37,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764431808/c2kxso4ce9pppvv4ccem.png"
+  ],
+  "category": "Bakery",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T15:56:51.324Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T15:56:51.324Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b17eee5e8a9beebc75a24"
+  },
+  "name": "apple",
+  "description": [
+    "fresh "
+  ],
+  "price": 100,
+  "offerPrice": 98,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764431852/dmdpfo7wg6wwfqhs9gve.png"
+  ],
+  "category": "Fruits",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T15:57:34.116Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T15:57:34.116Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b181ae5e8a9beebc75a26"
+  },
+  "name": "rice",
+  "description": [
+    "1 kg basmati"
+  ],
+  "price": 120,
+  "offerPrice": 111,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764431897/wjwjicr9ajv9p386nfv9.png"
+  ],
+  "category": "Grains",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T15:58:18.835Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T15:58:18.835Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b1847e5e8a9beebc75a28"
+  },
+  "name": "Lemon Juice",
+  "description": [
+    "fresh"
+  ],
+  "price": 200,
+  "offerPrice": 190,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764431942/ccmrtbvzh7u4fmoszxq3.png"
+  ],
+  "category": "Drinks",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T15:59:03.159Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T15:59:03.159Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b1869e5e8a9beebc75a2a"
+  },
+  "name": "Carrot",
+  "description": [
+    "fresh"
+  ],
+  "price": 30,
+  "offerPrice": 28,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764431976/wgzwmzdtyjex6n5hwkjm.png"
+  ],
+  "category": "Vegetables",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T15:59:37.436Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T15:59:37.436Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b188de5e8a9beebc75a2c"
+  },
+  "name": "milk",
+  "description": [
+    "Amul"
+  ],
+  "price": 35,
+  "offerPrice": 35,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432012/treubqkkvpxdnaalpsu1.png"
+  ],
+  "category": "Drinks",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:00:13.399Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:00:13.399Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b18b2e5e8a9beebc75a2e"
+  },
+  "name": "greeps",
+  "description": [
+    "fresh"
+  ],
+  "price": 150,
+  "offerPrice": 138,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432049/lygjcihxypvifuhyzqon.png"
+  ],
+  "category": "Fruits",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:00:50.515Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:00:50.515Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b18dbe5e8a9beebc75a30"
+  },
+  "name": "Orange",
+  "description": [
+    "fresh"
+  ],
+  "price": 170,
+  "offerPrice": 155,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432091/itdvleizinpxplynf0he.png"
+  ],
+  "category": "Fruits",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:01:31.910Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:01:31.910Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b18fbe5e8a9beebc75a32"
+  },
+  "name": "Maggie",
+  "description": [
+    "yupee"
+  ],
+  "price": 12,
+  "offerPrice": 12,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432122/wjsrxjfd1pzz2v1s9mqp.png"
+  ],
+  "category": "Instant",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:02:03.493Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:02:03.493Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b1924e5e8a9beebc75a34"
+  },
+  "name": "onion",
+  "description": [
+    "fresh"
+  ],
+  "price": 80,
+  "offerPrice": 78,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432164/mhnx30nthl762daid7ct.png"
+  ],
+  "category": "Vegetables",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:02:44.918Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:02:44.918Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b1958e5e8a9beebc75a36"
+  },
+  "name": "paneer",
+  "description": [
+    "delicious"
+  ],
+  "price": 250,
+  "offerPrice": 240,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432215/mtb44juhmlyv6silogdt.png"
+  ],
+  "category": "Bakery",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:03:36.599Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:03:36.599Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b1980e5e8a9beebc75a38"
+  },
+  "name": "tomato",
+  "description": [
+    "fresh"
+  ],
+  "price": 90,
+  "offerPrice": 88,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432256/gjmipjdnzub5zydjbmha.png"
+  ],
+  "category": "Vegetables",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:04:16.922Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:04:16.922Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b19a2e5e8a9beebc75a3a"
+  },
+  "name": "potato",
+  "description": [
+    "fresh"
+  ],
+  "price": 50,
+  "offerPrice": 45,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432289/aretiby5nebebsfnglbt.png"
+  ],
+  "category": "Vegetables",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:04:50.201Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:04:50.201Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b19dee5e8a9beebc75a3c"
+  },
+  "name": "pepsi",
+  "description": [
+    "can"
+  ],
+  "price": 60,
+  "offerPrice": 56,
+  "image": [
+    "https://res.cloudinary.com/dcf2d8zs8/image/upload/v1764432349/ygsiqieeneot6vy1chnu.png"
+  ],
+  "category": "Drinks",
+  "inStock": true,
+  "createdAt": {
+    "$date": "2025-11-29T16:05:50.395Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-29T16:05:50.395Z"
+  },
+  "__v": 0
+}]
